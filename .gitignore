@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights (too large for git)
+models/
+*.bin
+*.safetensors
+
+# Benchmark outputs (large result sets)
+results/
+*.csv
+
+# Keep benchmark result files (they're small and valuable for the blog)
+!baseline_results.json
+!nothink_results.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/

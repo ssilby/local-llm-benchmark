@@ -1,0 +1,51 @@
+{
+  "model": "qwen3.5:9b",
+  "num_runs": 3,
+  "gpu_memory": {
+    "used_mb": 10141,
+    "total_mb": 24564,
+    "percent": 41.3
+  },
+  "results": {
+    "short": {
+      "prompt_tokens": 3,
+      "avg_completion_tokens": 6,
+      "avg_ttft_ms": 3365.914779999912,
+      "std_ttft_ms": 3055.257404293657,
+      "avg_tokens_per_second": 79.49720408982634,
+      "std_tokens_per_second": 2.7044912272967796,
+      "avg_total_time_ms": 3441.4599283333396
+    },
+    "medium": {
+      "prompt_tokens": 17,
+      "avg_completion_tokens": 616.3333333333334,
+      "avg_ttft_ms": 5613.63925533351,
+      "std_ttft_ms": 4258.789921630243,
+      "avg_tokens_per_second": 98.79553967765732,
+      "std_tokens_per_second": 1.073138520264284,
+      "avg_total_time_ms": 11856.144599666854
+    },
+    "long": {
+      "prompt_tokens": 88,
+      "avg_completion_tokens": 1523.3333333333333,
+      "avg_ttft_ms": 9036.606642000455,
+      "std_ttft_ms": 661.6643963402674,
+      "avg_tokens_per_second": 101.3298464928232,
+      "std_tokens_per_second": 2.517755021456847,
+      "avg_total_time_ms": 24056.78830633345
+    },
+    "code": {
+      "prompt_tokens": 26,
+      "avg_completion_tokens": 289.6666666666667,
+      "avg_ttft_ms": 1470.4807569996774,
+      "std_ttft_ms": 345.61133466871814,
+      "avg_tokens_per_second": 84.26462903769702,
+      "std_tokens_per_second": 0.9719815562722434,
+      "avg_total_time_ms": 4912.421583666401
+    }
+  },
+  "summary": {
+    "avg_ttft_ms": 4871.660358583389,
+    "avg_tokens_per_second": 90.97180482450096
+  }
+}
